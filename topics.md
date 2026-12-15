@@ -70,6 +70,7 @@
 - [image-processing](#image-processing)
 - [ios](#ios)
 - [javascript](#javascript)
+- [jetpack-compose](#jetpack-compose)
 - [js](#js)
 - [knowledge-graph](#knowledge-graph)
 - [laravel](#laravel)
@@ -319,7 +320,7 @@
 - [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) - AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) - Skills for Designers and Engineers.
 - [tw93/Kami](https://github.com/tw93/Kami) - 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) - Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
@@ -328,7 +329,7 @@
 ## claude-skills 
 
 - [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) - AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
 - [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) - 
 
 ## cli 
@@ -551,6 +552,10 @@
 - [haizlin/fe-interview](https://github.com/haizlin/fe-interview) - 前端面试每日 3+1，以面试题来驱动学习，提倡每日学习与思考，每天进步一点！每天早上5点纯手工发布面试题（死磕自己，愉悦大家），6000+道前端面试题全面覆盖，HTML/CSS/JavaScript/Vue/React/Nodejs/TypeScript/ECMAScritpt/Webpack/Jquery/小程序/软技能……
 - [Advanced-Frontend/Daily-Interview-Question](https://github.com/Advanced-Frontend/Daily-Interview-Question) - 我是依扬（木易杨），公众号「高级前端进阶」作者，每天搞定一道前端大厂面试题，祝大家天天进步，一年后会看到不一样的自己。
 
+## jetpack-compose 
+
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
+
 ## js 
 
 - [KieSun/all-of-frontend](https://github.com/KieSun/all-of-frontend) - 你想知道的前端内容都在这
@@ -559,7 +564,7 @@
 
 ## knowledge-graph 
 
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
 - [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) - [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
 
 ## laravel 
@@ -627,6 +632,7 @@
 
 ## mcp 
 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
 - [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) - Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.
 - [mastra-ai/mastra](https://github.com/mastra-ai/mastra) - Mastra is the modern TypeScript framework for AI-powered applications and agents.
 - [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) - The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
@@ -701,8 +707,7 @@
 
 ## others 
 
-- [Kanvis-chen/kanvis-studio-3.0](https://github.com/Kanvis-chen/kanvis-studio-3.0) - Kanvis Studio 3.0 workbench snapshot for editable motion-layer reconstruction of the 50-effects tutorial promo.
-- [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+- [Kanvis-chen/kanvis-studio-3.0](https://github.com/Kanvis-chen/kanvis-studio-3.0) - Kanvis Studio 3.0: local-first, browser-based AI video editing workbench with CapCut-aligned timeline and built-in SVG motion catalog.
 - [adrianpunk/Punk-Posters](https://github.com/adrianpunk/Punk-Posters) - AdrianPunk's skills
 - [yang0/handraw-style](https://github.com/yang0/handraw-style) - 手绘风格编号画廊与双语提示词 Skill
 - [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) - 基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版
@@ -836,6 +841,8 @@
 
 ## react 
 
+- [paper-design/shaders](https://github.com/paper-design/shaders) - Zero-dependency canvas shaders that can be installed from npm or designed in Paper
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
 - [walterlow/freecut](https://github.com/walterlow/freecut) - FreeCut is a professional-grade video editor that runs entirely in your browser. Professional video editing, zero installation. Create stunning videos with multi-track editing, keyframe animations, re
 - [MengTo/threeui](https://github.com/MengTo/threeui) - Open-source ThreeUI Community catalog with live interactive components and complete Community source.
 - [adobe/react-spectrum](https://github.com/adobe/react-spectrum) - A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.
@@ -918,10 +925,12 @@
 
 ## swiftui 
 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) -  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 ## tailwindcss 
 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) - Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 - [andredelft/typora-tailwind-theme](https://github.com/andredelft/typora-tailwind-theme) - The beautiful Tailwind typography layout for Typora.
 
@@ -940,6 +949,7 @@
 
 ## typescript 
 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
 - [walterlow/freecut](https://github.com/walterlow/freecut) - FreeCut is a professional-grade video editor that runs entirely in your browser. Professional video editing, zero installation. Create stunning videos with multi-track editing, keyframe animations, re
 - [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) - Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code
 - [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) - Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.
