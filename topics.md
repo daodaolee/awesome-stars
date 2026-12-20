@@ -554,7 +554,7 @@
 
 ## jetpack-compose 
 
-- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - AI-native design system for humans and coding agents.
 
 ## js 
 
@@ -632,7 +632,7 @@
 
 ## mcp 
 
-- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - AI-native design system for humans and coding agents.
 - [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) - Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.
 - [mastra-ai/mastra](https://github.com/mastra-ai/mastra) - Mastra is the modern TypeScript framework for AI-powered applications and agents.
 - [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) - The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
@@ -842,7 +842,7 @@
 ## react 
 
 - [paper-design/shaders](https://github.com/paper-design/shaders) - Zero-dependency canvas shaders that can be installed from npm or designed in Paper
-- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - AI-native design system for humans and coding agents.
 - [walterlow/freecut](https://github.com/walterlow/freecut) - FreeCut is a professional-grade video editor that runs entirely in your browser. Professional video editing, zero installation. Create stunning videos with multi-track editing, keyframe animations, re
 - [MengTo/threeui](https://github.com/MengTo/threeui) - Open-source ThreeUI Community catalog with live interactive components and complete Community source.
 - [adobe/react-spectrum](https://github.com/adobe/react-spectrum) - A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.
@@ -925,12 +925,12 @@
 
 ## swiftui 
 
-- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - AI-native design system for humans and coding agents.
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) -  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 ## tailwindcss 
 
-- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - AI-native design system for humans and coding agents.
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) - Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 - [andredelft/typora-tailwind-theme](https://github.com/andredelft/typora-tailwind-theme) - The beautiful Tailwind typography layout for Typora.
 
@@ -949,7 +949,7 @@
 
 ## typescript 
 
-- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - Open-source Brand House Design System (React 19, Tailwind CSS v4, Base UI) — 90/9/1 Radix Sand × Flexoki, Apple G² continuous corners, 82 atomic primitives, 39 interactive specs, DTCG, native bridges 
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - AI-native design system for humans and coding agents.
 - [walterlow/freecut](https://github.com/walterlow/freecut) - FreeCut is a professional-grade video editor that runs entirely in your browser. Professional video editing, zero installation. Create stunning videos with multi-track editing, keyframe animations, re
 - [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) - Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code
 - [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) - Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.
