@@ -220,6 +220,7 @@
 
 ## TypeScript 
 
+- [sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) - 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
 - [paper-design/shaders](https://github.com/paper-design/shaders) - Zero-dependency canvas shaders that can be installed from npm or designed in Paper
 - [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) - AI-native design system for humans and coding agents.
 - [Kanvis-chen/kanvis-studio-3.0](https://github.com/Kanvis-chen/kanvis-studio-3.0) - Kanvis Studio 3.0: local-first, browser-based AI video editing workbench with CapCut-aligned timeline and built-in SVG motion catalog.
