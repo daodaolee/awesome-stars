@@ -59,9 +59,12 @@
 - [font](#font)
 - [framework](#framework)
 - [frontend](#frontend)
+- [game-development](#game-development)
+- [gamedev](#gamedev)
 - [generative-ai](#generative-ai)
 - [git](#git)
 - [github](#github)
+- [godot](#godot)
 - [google](#google)
 - [gui](#gui)
 - [hacktoberfest](#hacktoberfest)
@@ -98,6 +101,7 @@
 - [open-source](#open-source)
 - [openai](#openai)
 - [others](#others)
+- [pixel-art](#pixel-art)
 - [productivity](#productivity)
 - [programming](#programming)
 - [prompt-engineering](#prompt-engineering)
@@ -154,6 +158,7 @@
 
 ## agent-skills 
 
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 - [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) - AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) - Skills for Designers and Engineers.
 - [tw93/Kami](https://github.com/tw93/Kami) - 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
@@ -188,6 +193,7 @@
 
 ## ai-agents 
 
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 - [daodaolee/orcamily](https://github.com/daodaolee/orcamily) - 3D Low-poly Orca island plugin for inspecting bots, capability boundaries, and verifiable causal provenance.
 - [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 - [tw93/Kami](https://github.com/tw93/Kami) - 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
@@ -320,6 +326,7 @@
 
 ## claude-code 
 
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 - [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) - Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
 - [sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) - 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
 - [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
@@ -472,6 +479,14 @@
 - [lgwebdream/FE-Interview](https://github.com/lgwebdream/FE-Interview) - 🔥🔥🔥 前端面试，独有前端面试题详解，前端面试刷题必备，1000+前端面试真题，Html、Css、JavaScript、Vue、React、Node、TypeScript、Webpack、算法、网络与安全、浏览器
 - [haizlin/fe-interview](https://github.com/haizlin/fe-interview) - 前端面试每日 3+1，以面试题来驱动学习，提倡每日学习与思考，每天进步一点！每天早上5点纯手工发布面试题（死磕自己，愉悦大家），6000+道前端面试题全面覆盖，HTML/CSS/JavaScript/Vue/React/Nodejs/TypeScript/ECMAScritpt/Webpack/Jquery/小程序/软技能……
 
+## game-development 
+
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+
+## gamedev 
+
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+
 ## generative-ai 
 
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) - Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
@@ -486,6 +501,10 @@
 ## github 
 
 - [release-it/release-it](https://github.com/release-it/release-it) - 🚀 Automate versioning and package publishing
+
+## godot 
+
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 
 ## google 
 
@@ -821,6 +840,10 @@
 - [Weiwf/docker-mindmap](https://github.com/Weiwf/docker-mindmap) - 利用思维导图整理的docker知识点
 - [jirengu/frontend-interview](https://github.com/jirengu/frontend-interview) - 前端笔试面试题题库
 
+## pixel-art 
+
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+
 ## productivity 
 
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) - A native macOS launcher built for productivity. Fast, lightweight, and open source.
@@ -839,6 +862,7 @@
 
 ## python 
 
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) - Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
 
 ## pytorch 
